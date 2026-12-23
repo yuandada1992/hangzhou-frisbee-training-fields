@@ -1,8 +1,8 @@
 window.siteData = {
   "meta": {
-    "generatedAt": "2026-12-22",
-    "lastAutoScan": "2026-12-22 18:52",
-    "heroKicker": "Hangzhou Frisbee Training Fieldbook / 2026-12-22",
+    "generatedAt": "2026-12-23",
+    "lastAutoScan": "2026-12-23 19:00",
+    "heroKicker": "Hangzhou Frisbee Training Fieldbook / 2026-12-23",
     "budgetLine": "300"
   },
   "summary": [
